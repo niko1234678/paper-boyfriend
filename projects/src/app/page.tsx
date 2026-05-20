@@ -24,7 +24,7 @@ export default function HomePage() {
             <Heart className="w-6 h-6 text-pink-400 fill-pink-400" />
             <Sparkles className="w-5 h-5 text-purple-400" />
           </div>
-          <h1 className="text-3xl font-bold text-gray-800 mb-2">
+          <h1 className="mb-3 bg-gradient-to-r from-rose-500 via-pink-400 to-purple-400 bg-clip-text font-serif text-4xl font-semibold tracking-[0.08em] text-transparent drop-shadow-sm">
             选择你的虚拟男友
           </h1>
           <p className="text-gray-500 text-sm max-w-xs mx-auto">
